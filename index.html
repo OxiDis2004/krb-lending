@@ -9,6 +9,7 @@
     <meta name="author" content="Студент Пономаренко Денис" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0f172a" />
+    <link rel="stylesheet" href="styles/main.css" />
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="NutriSys — бакалаврська робота" />
@@ -46,44 +47,68 @@
     <header class="site-header" aria-label="Верхня навігація">
         <div class="container nav">
             <a href="#hero" class="brand" aria-label="На початок сторінки">
-                <span class="brand-mark" aria-hidden="true">N</span>
-                <span>NutriSys Thesis</span>
+                <span class="brand-mark" aria-hidden="true">
+                    N
+                </span>
+                <span>NutriSys Landing Page</span>
             </a>
 
             <nav aria-label="Основна навігація">
                 <ul class="nav-links">
+                    <li><a href="#hero">Опис</a></li>
                     <li><a href="#about">Про роботу</a></li>
                     <li><a href="#features">Можливості</a></li>
                     <li><a href="#development">Розробка</a></li>
-                    <li><a href="#quality">Якість</a></li>
                     <li><a href="#repository">Репозиторій</a></li>
+                    <li><a href="#illustration">Ілюстрації</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main id="main">
-        <section id="hero">
-            <div class="container hero-grid">
-                <div>
-                    <span class="eyebrow">Бакалаврська робота · веб-презентація</span>
-                    <h1>NutriSys — інформаційна система розпізнавання продуктів харчування</h1>
-                </div>
+        <section id="title" aria-labelledby="main-title">
+            <span class="eyebrow">Бакалаврська робота · веб-презентація</span>
 
-                <aside class="hero-card" aria-label="Коротка характеристика проєкту">
-                    <div class="images">
-                        <div>
-                            <h3>Інтерфейс системи NutriSys</h3>
-                            <img src=""
-                                 alt="Інтерфейс системи NutriSys з результатами розпізнавання їжі">
-                        </div>
-                        <div>
-                            <h3>Структурна схема системи</h3>
-                            <img src=""
-                                 alt="Схема інформаційної системи розпізнавання харчових продуктів">
-                        </div>
+            <h1 id="main-title">
+                Інформаційна система розпізнавання харчових продуктів
+                на основі штучних нейронних мереж
+            </h1>
+
+            <h2 lang="en">
+                Information System for Food Product Recognition
+                Based on Artificial Neural Networks
+            </h2>
+        </section>
+
+        <section id="hero">
+            <div class="container">
+                <div>
+                    <article class="card solo-card">
+                        <h3>Короткий опис</h3>
+                        <p>
+                            NutriSys — це бакалаврський проєкт, присвячений розробці інтелектуальної системи для розпізнавання їжі за
+                            зображенням, визначення калорійності, самоконтролю випитої води та аналізу основних нутрієнтів.
+                            Рішення поєднує комп'ютерний зір,серверну обробку запитів, Telegram-бот для швидкої взаємодії
+                            та веб-інтерфейс для перегляду статистики, історії та персональних показників.
+                            Система орієнтована на швидке й точне розпізнавання їжі, аналіз білків, жирів і вуглеводів,
+                            а також масштабоване розгортання за допомогою Kubernetes. У звіті бакалаврської практики проєкт
+                            розглядається як інструмент цифрового здоров'я, що спрощує контроль харчування та зменшує
+                            потребу в ручному введенні даних.
+                        </p>
+                    </article>
+                    <article class="card solo-card">
+                        <h3>Ключові слова</h3>
+                        <p>
+                            штучний інтелект, комп’ютерний зір, розпізнавання їжі,
+                            калорійність, нутрієнти, FastAPI, TypeScript, Kubernetes
+                        </p>
+                    </article>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#repository">Переглянути репозиторій</a>
+                        <a class="btn btn-secondary" href="#development">Етапи розробки</a>
                     </div>
-                </aside>
+                </div>
             </div>
         </section>
 
@@ -92,20 +117,54 @@
                 <div class="section-head">
                     <div>
                         <h2>Актуальність, мета та завдання роботи</h2>
+                        <p>
+                            Зміст цієї секції базується на фактичному описі NutriSys у репозиторії
+                            та на формулюваннях зі звіту з переддипломної практики.
+                        </p>
                     </div>
                 </div>
 
                 <div class="split">
                     <article class="card">
                         <h3>Актуальність теми</h3>
+                        <p>
+                            У сучасних умовах контроль харчування залишається важливою складовою підтримки здорового способу життя,
+                            проте ручне ведення харчового щоденника потребує часу та часто супроводжується помилками. У звіті
+                            зазначено, що актуальність роботи зумовлена потребою у сучасній інформаційній системі, яка поєднує
+                            технології штучного інтелекту, машинного навчання та мобільних рішень для автоматизованого
+                            розпізнавання продуктів і страв, розрахунку калорійності, збереження даних та формування статистики.
+                        </p>
                     </article>
                     <article class="card">
                         <h3>Мета дослідження</h3>
+                        <p>
+                            Головною метою є проєктування інформаційної системи розпізнавання продуктів харчування, яка поєднує
+                            зручність Telegram-бота, можливості веб-інтерфейсу та потужність серверної обробки даних. Система має
+                            забезпечувати інтеграцію між компонентами, підтримувати масштабування при підвищеному навантаженні та
+                            відповідати сучасним вимогам до розробки програмного забезпечення.
+                        </p>
                     </article>
                 </div>
 
-                <article class="card" style="margin-top: 1.2rem;">
+                <article class="card solo-card">
                     <h3>Основні завдання</h3>
+                    <ul class="list">
+                        <li>Проаналізувати сучасні підходи до побудови клієнт-серверної інфраструктури для систем розпізнавання їжі;</li>
+                        <li>Спроєктувати серверну частину, що приймає запити, обробляє зображення та координує взаємодію модулів;</li>
+                        <li>Обґрунтувати вибір AI-архітектури, підготувати датасет і виконати навчання моделі;</li>
+                        <li>Реалізувати Telegram-бот і веб-інтерфейс для взаємодії користувача із системою;</li>
+                        <li>Забезпечити збереження даних, статистику та базові механізми персоналізації;</li>
+                        <li>Підготувати систему до контейнеризації, оркестрації та подальшого масштабування.</li>
+                    </ul>
+                </article>
+
+                <article class="card solo-card">
+                    <h3>Очікувані результати</h3>
+                    <p>
+                        Розроблена система дозволить автоматично визначати продукти на зображеннях,
+                        обчислювати їх калорійність та нутрієнти, а також формувати статистику
+                        харчування користувача через Telegram-бот і веб-інтерфейс.
+                    </p>
                 </article>
             </div>
         </section>
@@ -115,36 +174,85 @@
                 <div class="section-head">
                     <div>
                         <h2>Методологія та функціональні можливості</h2>
+                        <p>
+                            NutriSys поєднує штучний інтелект, серверну архітектуру,
+                            Telegram-взаємодію та веб-аналітику в єдиній інформаційній системі.
+                        </p>
                     </div>
                 </div>
 
                 <div class="features-grid">
                     <article class="feature">
                         <h3>Модуль штучного інтелекту</h3>
+                        <p>
+                            У звіті основою AI-модуля визначено DynamicDet —
+                            динамічну архітектуру детекції об'єктів, побудовану на модифікованому підході YOLOv7
+                            з адаптивними обчисленнями для балансу між точністю та швидкодією.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Підготовка датасету</h3>
+                        <p>
+                            Для навчання використано відкритий food dataset із Roboflow Universe.
+                            Зображення було розмічено у форматі, сумісному з YOLO,
+                            та розділено на тренувальну, валідаційну й тестову вибірки.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Серверна частина</h3>
+                        <p>
+                            Сервер реалізовано з використанням FastAPI та REST API.
+                            Він приймає зображення, валідовує дані, передає їх до AI-модуля,
+                            зберігає результати та взаємодіє з базою даних і зовнішніми сервісами.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Telegram-бот</h3>
+                        <p>
+                            Бот реалізовано на базі Aiogram як окремий клієнтський модуль.
+                            Він дозволяє надсилати фото для розпізнавання, вести облік води,
+                            переглядати статистику та оновлювати персональні параметри користувача.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Веб-інтерфейс</h3>
+                        <p>
+                            У звіті веб-інтерфейс описано як SPA-застосунок на Vue.js і TypeScript.
+                            У репозиторії він представлений окремим модулем <code>web</code> зі структурами
+                            <code>src</code>, <code>public</code>, <code>e2e</code> та конфігурацією для Vite.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Збереження даних</h3>
+                        <p>
+                            Система використовує реляційну базу даних для метаданих і зовнішнє
+                            файлове сховище nscale для зображень. Це дозволяє розділити роботу
+                            зі структурованими даними та файлами й спростити подальший аналіз історії харчування.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Масштабованість</h3>
+                        <p>
+                            Контейнеризація виконана через Docker, а оркестрація — через Kubernetes
+                            підтримує scalable backend with Kubernetes, а запуск локального
+                            кластера здійснюється через Helm.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Очікувані результати</h3>
+                        <p>
+                            Очікується отримання інформаційної системи, яка автоматично обробляє зображення,
+                            формує персональні звіти щодо калорійності та нутрієнтів і надає доступ
+                            до сервісу через Telegram-бот і веб-інтерфейс без потреби в окремому мобільному застосунку.
+                        </p>
                     </article>
                     <article class="feature">
                         <h3>Подальший розвиток</h3>
+                        <p>
+                            Архітектура проєкту допускає розширення функціоналу, зокрема іншомовну версію сайту,
+                            персоналізовані рекомендації з харчування, інтеграцію з фітнес-сервісами
+                            та розвиток аналітики користувацьких даних.
+                        </p>
                     </article>
                 </div>
             </div>
@@ -155,31 +263,53 @@
                 <div class="section-head">
                     <div>
                         <h2>Архітектура проєкту та процес розробки</h2>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="quality">
-            <div class="container">
-                <div class="section-head">
-                    <div>
-                        <h2>Якість реалізації</h2>
+                        <p>
+                            Репозиторій NutriSys вже демонструє поділ системи на окремі модулі
+                        </p>
                     </div>
                 </div>
 
-                <div class="seo-grid">
-                    <article class="seo-item">
-                        <h3>SEO</h3>
+                <div class="repo-banner" role="note">
+                    <strong>Структура репозиторію NutriSys:</strong>
+                    у корені проєкту розміщено каталоги <code>server</code>,
+                    <code>telegram-bot</code>, <code>web</code> та <code>chart</code>.
+                    Окремо присутні <code>.github/workflows</code> для автоматизації,
+                    а також скрипт <code>public-local-helm.sh</code> для локального запуску з Helm.
+                </div>
+
+                <div class="timeline" style="margin-top: 1rem;">
+                    <article class="timeline-item">
+                        <span class="tag">Server</span>
+                        <h3>Backend API</h3>
+                        <p>
+                            Модуль <code>server</code> містить <code>src</code>,
+                            <code>test</code>, <code>openapi</code>, <code>postman</code>, Dockerfile
+                        </p>
                     </article>
-                    <article class="seo-item">
-                        <h3>Доступність</h3>
+                    <article class="timeline-item">
+                        <span class="tag">Bot</span>
+                        <h3>Telegram client</h3>
+                        <p>
+                            Модуль <code>telegram-bot</code> оформлений окремо,
+                            має власний <code>src</code>, <code>test</code>, Dockerfile і requirements
+                        </p>
                     </article>
-                    <article class="seo-item">
-                        <h3>Адаптивність</h3>
+                    <article class="timeline-item">
+                        <span class="tag">Web</span>
+                        <h3>SPA interface</h3>
+                        <p>
+                            Модуль <code>web</code> містить <code>src</code>, <code>public</code>, <code>e2e</code>,
+                            <code>package.json</code>, <code>vite.config.ts</code> та TypeScript-конфігурації
+                        </p>
                     </article>
-                    <article class="seo-item">
-                        <h3>Якість коду</h3>
+                    <article class="timeline-item">
+                        <span class="tag">Deploy</span>
+                        <h3>Infrastructure</h3>
+                        <p>
+                            Для розгортання використовуються Docker, Kubernetes і Helm.
+                            Такий підхід забезпечує ізоляцію компонентів, автоматизацію запуску
+                            та готовність до масштабування.
+                        </p>
                     </article>
                 </div>
             </div>
@@ -188,23 +318,52 @@
         <section id="repository">
             <div class="container">
                 <div class="section-head">
-                    <div>
-                        <h2>Посилання, контакти та повний текст</h2>
-                    </div>
+                    <h2>Посилання, контакти та повний текст</h2>
                 </div>
 
                 <div class="split">
-                    <article class="card">
+                    <article class="card" style="padding: 1.4rem;">
                         <h3>Публічний репозиторій</h3>
+                        <ul class="list">
+                            <li><a href="https://github.com/OxiDis2004/NutriSys" target="_blank" rel="noopener noreferrer">GitHub repository: OxiDis2004/NutriSys</a></li>
+                            <li><a href="https://github.com/OxiDis2004/NutriSys/blob/main/README.md" target="_blank" rel="noopener noreferrer">README з описом функціоналу та запуску</a></li>
+                        </ul>
                     </article>
 
-                    <article class="card">
+                    <article class="card" style="padding: 1.4rem;">
                         <h3>Повний текст і контакти</h3>
+                        <ul class="list">
+                            <li>Автор: Денис Пономаренко.</li>
+                            <li>Спеціальність / група: ІНз-21с.</li>
+                            <li><a href="https://github.com/OxiDis2004" target="_blank" rel="noopener noreferrer">GitHub profile</a></li>
+                        </ul>
                     </article>
                 </div>
+            </div>
+        </section>
 
-                <article class="card" style="margin-top: 1.2rem;">
-                    <h3>Ілюстративні матеріали</h3>
+        <section id="illustration">
+            <div class="container">
+                <h2>Ілюстративні матеріали</h2>
+                <article class="card illustration">
+                    <h3>Структурна схема системи</h3>
+                    <img src="/images/component-diagram.png"
+                         alt="Схема інформаційної системи розпізнавання харчових продуктів">
+                </article>
+                <article class="card illustration">
+                    <h3>Структурна схема обробки запиту розпізнавання</h3>
+                    <img src="/images/activity-diagram.png"
+                         alt="Діаграма обробки запиту розпізнавання: передача зображення від користувача до сервера, аналіз модулем штучного інтелекту та повернення результату">
+                </article>
+                <article class="card illustration">
+                    <h3>Інтерфейс системи NutriSys</h3>
+                    <img src="/images/web-interface.png"
+                         alt="Інтерфейс системи NutriSys з результатами розпізнавання їжі">
+                </article>
+                <article class="card illustration">
+                    <h3>ER-діаграма бази даних</h3>
+                    <img src="/images/er-diagram.png"
+                         alt="ER-діаграма бази даних">
                 </article>
             </div>
         </section>
@@ -213,10 +372,10 @@
     <footer>
         <div class="container footer-grid">
             <div>
-                <strong>NutriSys Thesis Landing Page</strong>
+                <strong>NutriSys Landing Page</strong>
                 <p class="footer-note">Односторінковий веб-сайт для представлення бакалаврської роботи з дотриманням вимог сучасної веб-розробки та культури ведення Git-репозиторію.</p>
             </div>
-            <a class="btn btn-secondary" href="#hero">Нагору</a>
+            <a class="btn btn-secondary" href="#title">Нагору</a>
         </div>
     </footer>
 </body>
