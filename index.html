@@ -10,23 +10,214 @@
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0f172a" />
 
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NutriSys — бакалаврська робота" />
+    <meta property="og:description" content="Сайт-презентація бакалаврської роботи про систему розпізнавання харчових продуктів та аналізу нутрієнтів." />
+    <meta property="og:locale" content="uk_UA" />
+
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" type="image/png" href="favicon-32x32.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
     <link rel="manifest" href="site.webmanifest" />
     <link rel="canonical" href="https://oxidis2004.github.io/" />
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CreativeWork",
+            "name": "NutriSys — бакалаврська робота",
+            "author": {
+                "@type": "Person",
+                "name": "Студент Пономаренко Денис"
+            },
+            "inLanguage": "uk",
+            "about": [
+                "Розпізнавання харчових продуктів",
+                "Комп'ютерний зір",
+                "Підрахунок калорійності",
+                "Аналіз нутрієнтів"
+            ],
+            "description": "Односторінковий сайт-презентація бакалаврської роботи про систему розпізнавання їжі.",
+            "url": "https://oxidis2004.github.io/"
+        }
+    </script>
 </head>
 <body>
     <header class="site-header" aria-label="Верхня навігація">
+        <div class="container nav">
+            <a href="#hero" class="brand" aria-label="На початок сторінки">
+                <span class="brand-mark" aria-hidden="true">N</span>
+                <span>NutriSys Thesis</span>
+            </a>
 
+            <nav aria-label="Основна навігація">
+                <ul class="nav-links">
+                    <li><a href="#about">Про роботу</a></li>
+                    <li><a href="#features">Можливості</a></li>
+                    <li><a href="#development">Розробка</a></li>
+                    <li><a href="#quality">Якість</a></li>
+                    <li><a href="#repository">Репозиторій</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main id="main">
+        <section id="hero">
+            <div class="container hero-grid">
+                <div>
+                    <span class="eyebrow">Бакалаврська робота · веб-презентація</span>
+                    <h1>NutriSys — інформаційна система розпізнавання продуктів харчування</h1>
+                </div>
 
+                <aside class="hero-card" aria-label="Коротка характеристика проєкту">
+                    <div class="images">
+                        <div>
+                            <h3>Інтерфейс системи NutriSys</h3>
+                            <img src=""
+                                 alt="Інтерфейс системи NutriSys з результатами розпізнавання їжі">
+                        </div>
+                        <div>
+                            <h3>Структурна схема системи</h3>
+                            <img src=""
+                                 alt="Схема інформаційної системи розпізнавання харчових продуктів">
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2>Актуальність, мета та завдання роботи</h2>
+                    </div>
+                </div>
+
+                <div class="split">
+                    <article class="card">
+                        <h3>Актуальність теми</h3>
+                    </article>
+                    <article class="card">
+                        <h3>Мета дослідження</h3>
+                    </article>
+                </div>
+
+                <article class="card" style="margin-top: 1.2rem;">
+                    <h3>Основні завдання</h3>
+                </article>
+            </div>
+        </section>
+
+        <section id="features">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2>Методологія та функціональні можливості</h2>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature">
+                        <h3>Модуль штучного інтелекту</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Підготовка датасету</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Серверна частина</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Telegram-бот</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Веб-інтерфейс</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Збереження даних</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Масштабованість</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Очікувані результати</h3>
+                    </article>
+                    <article class="feature">
+                        <h3>Подальший розвиток</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="development">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2>Архітектура проєкту та процес розробки</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quality">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2>Якість реалізації</h2>
+                    </div>
+                </div>
+
+                <div class="seo-grid">
+                    <article class="seo-item">
+                        <h3>SEO</h3>
+                    </article>
+                    <article class="seo-item">
+                        <h3>Доступність</h3>
+                    </article>
+                    <article class="seo-item">
+                        <h3>Адаптивність</h3>
+                    </article>
+                    <article class="seo-item">
+                        <h3>Якість коду</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="repository">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <h2>Посилання, контакти та повний текст</h2>
+                    </div>
+                </div>
+
+                <div class="split">
+                    <article class="card">
+                        <h3>Публічний репозиторій</h3>
+                    </article>
+
+                    <article class="card">
+                        <h3>Повний текст і контакти</h3>
+                    </article>
+                </div>
+
+                <article class="card" style="margin-top: 1.2rem;">
+                    <h3>Ілюстративні матеріали</h3>
+                </article>
+            </div>
+        </section>
     </main>
 
     <footer>
-
+        <div class="container footer-grid">
+            <div>
+                <strong>NutriSys Thesis Landing Page</strong>
+                <p class="footer-note">Односторінковий веб-сайт для представлення бакалаврської роботи з дотриманням вимог сучасної веб-розробки та культури ведення Git-репозиторію.</p>
+            </div>
+            <a class="btn btn-secondary" href="#hero">Нагору</a>
+        </div>
     </footer>
 </body>
 </html>
